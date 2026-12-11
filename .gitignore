@@ -19,3 +19,6 @@ Desktop.ini
 # Logs / temp
 *.log
 *.tmp
+
+# Claude Code worktrees / local state
+.claude/
